@@ -71,7 +71,7 @@
       </a>
 
       <!-- Desktop Navigation Menu -->
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-warm-800" aria-label="메인 메뉴">
+      <nav class="hidden md:flex items-center gap-6 lg:gap-7 text-sm font-medium text-warm-800 whitespace-nowrap" aria-label="메인 메뉴">
         <a href="#about" class="hover:text-rose-500 transition-colors" data-i18n="navAbout">살롱 소개</a>
         <a href="#services" class="hover:text-rose-500 transition-colors" data-i18n="navServices">시술 안내</a>
         <a href="#prices" class="hover:text-rose-500 transition-colors" data-i18n="navPrices">가격 안내</a>
@@ -81,7 +81,7 @@
       </nav>
 
       <!-- Right Controls: Language & Action -->
-      <div class="hidden md:flex items-center gap-4">
+      <div class="hidden md:flex items-center gap-4 shrink-0">
         <!-- Language Switcher -->
         <div class="inline-flex p-1 bg-warm-100 rounded-full text-xs" role="group" aria-label="언어 선택">
           <button type="button" class="lang-btn px-2.5 py-1 rounded-full transition-all bg-white shadow-sm font-semibold text-stone-900" data-lang="ko">KR</button>
@@ -90,7 +90,7 @@
         </div>
 
         <!-- Quick Book Button -->
-        <button type="button" class="btn-primary open-booking-modal !py-2.5 !px-5 text-sm">
+        <button type="button" class="btn-primary open-booking-modal !py-2.5 !px-5 text-sm whitespace-nowrap">
           <span><span data-i18n="btnQuickBook">예약 문의하기</span></span>
           <span class="text-xs">♡</span>
         </button>
@@ -291,19 +291,22 @@
               <div class="service-icon-circle">
                 ✂️
               </div>
-              <h3 class="font-serif text-2xl font-bold text-warm-900 mb-2" data-i18n="cutTitle">Hair Cut</h3>
+              <h3 class="font-serif text-xl xl:text-2xl font-bold text-warm-900 mb-2" data-i18n="cutTitle">Hair Cut</h3>
               <p class="text-sm text-warm-800 leading-relaxed mb-6" data-i18n="cutDesc">
                 트렌디한 감각과 섬세한 테크닉으로 완성하는 여성·남성 맞춤형 디자인 커트.
               </p>
               <ul class="text-xs text-warm-800 space-y-2 mb-6 border-t border-warm-100 pt-4">
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="cutItem1">여성 디자인 레이어드 / 태슬 컷</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="cutItem1">여성 디자인 레이어드 / 태슬 컷</span>
                 </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="cutItem2">남성 댄디 / 가일 컷 & 다운펌</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="cutItem2">남성 댄디 / 가일 컷 & 다운펌</span>
                 </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="cutItem3">페이스라인 맞춤 앞머리 디자인</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="cutItem3">페이스라인 맞춤 앞머리 디자인</span>
                 </li>
               </ul>
             </div>
@@ -316,19 +319,22 @@
               <div class="service-icon-circle">
                 🎨
               </div>
-              <h3 class="font-serif text-2xl font-bold text-warm-900 mb-2" data-i18n="colorTitle">Color</h3>
+              <h3 class="font-serif text-xl xl:text-2xl font-bold text-warm-900 mb-2" data-i18n="colorTitle">Color</h3>
               <p class="text-sm text-warm-800 leading-relaxed mb-6" data-i18n="colorDesc">
                 모발 손상을 최소화하는 프리미엄 염모제를 사용한 감성 컬러 & 톤온톤 스타일링.
               </p>
               <ul class="text-xs text-warm-800 space-y-2 mb-6 border-t border-warm-100 pt-4">
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="colorItem1">퍼스널 톤 맞춤 전체 염색</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="colorItem1">퍼스널 톤 맞춤 전체 염색</span>
                 </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="colorItem2">깔끔하고 자연스러운 뿌리염색</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="colorItem2">깔끔하고 자연스러운 뿌리염색</span>
                 </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="colorItem3">탈색 및 애쉬/트렌드 컬러링</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="colorItem3">탈색 및 애쉬/트렌드 컬러링</span>
                 </li>
               </ul>
             </div>
@@ -341,19 +347,22 @@
               <div class="service-icon-circle">
                 🌿
               </div>
-              <h3 class="font-serif text-2xl font-bold text-warm-900 mb-2" data-i18n="permTitle">Perm</h3>
+              <h3 class="font-serif text-xl xl:text-2xl font-bold text-warm-900 mb-2" data-i18n="permTitle">Perm</h3>
               <p class="text-sm text-warm-800 leading-relaxed mb-6" data-i18n="permDesc">
                 자연스러운 볼륨과 손질이 쉬운 웨이브를 선사하는 셋팅·디지털·볼륨 열펌.
               </p>
               <ul class="text-xs text-warm-800 space-y-2 mb-6 border-t border-warm-100 pt-4">
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="permItem1">우아한 C컬 / S컬 열펌</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="permItem1">우아한 C컬 / S컬 열펌</span>
                 </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="permItem2">드라이한 듯 자연스러운 셋팅펌</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="permItem2">드라이한 듯 자연스러운 셋팅펌</span>
                 </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="permItem3">뿌리볼륨펌 & 남성 볼륨펌</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="permItem3">뿌리볼륨펌 & 남성 볼륨펌</span>
                 </li>
               </ul>
             </div>
@@ -366,19 +375,22 @@
               <div class="service-icon-circle">
                 ✨
               </div>
-              <h3 class="font-serif text-2xl font-bold text-warm-900 mb-2" data-i18n="straightTitle">Straightening</h3>
+              <h3 class="font-serif text-xl xl:text-2xl font-bold text-warm-900 mb-2" data-i18n="straightTitle">Straightening</h3>
               <p class="text-sm text-warm-800 leading-relaxed mb-6" data-i18n="straightDesc">
                 윤기와 찰랑임을 되찾아주는 프리미엄 매직 스트레이트 & 모발 영양 클리닉.
               </p>
               <ul class="text-xs text-warm-800 space-y-2 mb-6 border-t border-warm-100 pt-4">
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="straightItem1">차분하고 찰랑이는 매직 스트레이트</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="straightItem1">차분하고 찰랑이는 매직 스트레이트</span>
                 </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="straightItem2">끝부분 컬을 살린 볼륨 매직</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="straightItem2">끝부분 컬을 살린 볼륨 매직</span>
                 </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-rose-400">✔</span> <span data-i18n="straightItem3">극손상모 복구 케라틴 케어</span>
+                <li class="icon-text-row">
+                  <span class="icon-text-prefix text-rose-400" aria-hidden="true">✔</span>
+                  <span class="icon-text-body" data-i18n="straightItem3">극손상모 복구 케라틴 케어</span>
                 </li>
               </ul>
             </div>
@@ -387,7 +399,7 @@
 
         </div>
 
-        <div class="mt-12 text-center text-xs text-warm-800" data-i18n="serviceNotice">* 기장(Short / Medium / Long)과 모발 상태에 따라 시술 시간과 견적이 상이하므로 문자로 사진과 함께 문의해 주시면 친절히 안내해 드립니다.</div>
+        <p class="mt-12 text-center text-xs text-warm-800 max-w-2xl mx-auto leading-relaxed" data-i18n="serviceNotice">* 기장(Short / Medium / Long)과 모발 상태에 따라 시술 시간과 견적이 상이하므로 문자로 사진과 함께 문의해 주시면 친절히 안내해 드립니다.</p>
 
       </div>
     </section>
@@ -594,9 +606,9 @@
                   <p class="text-xs text-warm-800 font-medium" data-i18n="priceSpecialSub">Men's Haircut + Scalp Care</p>
                 </div>
               </div>
-              <div class="flex items-center gap-4 self-end sm:self-center">
-                <span class="font-serif text-3xl sm:text-4xl font-bold text-rose-600">$45</span>
-                <button type="button" class="btn-primary open-booking-modal !py-2 !px-4 text-xs" data-service="Men's Haircut + Scalp Care (남성 컷 + 두피 스켈프 케어 $45)">
+              <div class="flex items-center gap-4 self-end sm:self-center shrink-0">
+                <span class="font-serif text-3xl sm:text-4xl font-bold text-rose-600 whitespace-nowrap">$45</span>
+                <button type="button" class="btn-primary open-booking-modal !py-2 !px-4 text-xs whitespace-nowrap" data-service="Men's Haircut + Scalp Care (남성 컷 + 두피 스켈프 케어 $45)">
                   <span data-i18n="priceSpecialBtn">예약하기</span>
                 </button>
               </div>
@@ -617,14 +629,14 @@
          Hours & Studio Information Section
          ======================================================================== -->
     <section id="hours" class="py-16 sm:py-24 bg-rose-50/50 border-y border-rose-100">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-12 items-center">
           
           <!-- Hours Box -->
-          <div class="bg-white p-8 sm:p-10 rounded-3xl border border-warm-200 shadow-md">
+          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-warm-200 shadow-md">
             <div class="flex items-center gap-3 mb-6">
-              <div class="w-12 h-12 rounded-full bg-rose-100 flex items-center justify-center text-rose-600 text-xl">
+              <div class="w-12 h-12 rounded-full bg-rose-100 flex items-center justify-center text-rose-600 text-xl shrink-0" aria-hidden="true">
                 🕒
               </div>
               <div>
@@ -634,45 +646,48 @@
             </div>
 
             <div class="space-y-4 mb-8">
-              <div class="flex items-center justify-between py-3 border-b border-warm-100">
-                <span class="font-semibold text-warm-900" data-i18n="hoursDays">화요일 ~ 토요일 (Tue ~ Sat)</span>
-                <span class="font-serif text-lg font-bold text-rose-600" data-i18n="hoursTime">10:00 AM ~ 5:00 PM</span>
+              <div class="hours-row py-3 border-b border-warm-100">
+                <span class="font-semibold text-warm-900" data-i18n="hoursDays">화요일 ~ 토요일 <span class="inline-block whitespace-nowrap">(Tue ~ Sat)</span></span>
+                <span class="font-serif text-lg font-bold text-rose-600 whitespace-nowrap shrink-0" data-i18n="hoursTime">10:00 AM ~ 5:00 PM</span>
               </div>
-              <div class="flex items-center justify-between py-3 border-b border-warm-100">
-                <span class="font-semibold text-warm-800" data-i18n="hoursSunMon">일요일 · 월요일 (Sun · Mon)</span>
-                <span class="text-sm font-semibold text-stone-500 bg-stone-100 px-3 py-1 rounded-full" data-i18n="hoursClosed">정기 휴무 (Closed)</span>
+              <div class="hours-row py-3 border-b border-warm-100">
+                <span class="font-semibold text-warm-800" data-i18n="hoursSunMon">일요일 · 월요일 <span class="inline-block whitespace-nowrap">(Sun · Mon)</span></span>
+                <span class="text-sm font-semibold text-stone-500 bg-stone-100 px-3 py-1 rounded-full whitespace-nowrap shrink-0" data-i18n="hoursClosed">정기 휴무 (Closed)</span>
               </div>
             </div>
 
-            <div class="bg-warm-50 p-4 rounded-xl border border-warm-200 text-xs text-warm-800 leading-relaxed" data-i18n="hoursTip">💡 100% 예약제로 운영되오니 방문 전 반드시 문자나 카카오톡으로 일정을 예약해 주시기 바랍니다.</div>
+            <div class="bg-warm-50 p-4 rounded-xl border border-warm-200 text-xs text-warm-800 leading-relaxed icon-text-row">
+              <span class="icon-text-prefix" aria-hidden="true">💡</span>
+              <span class="icon-text-body" data-i18n="hoursTip">100% 예약제로 운영되오니 방문 전 반드시 문자나 카카오톡으로 일정을 예약해 주시기 바랍니다.</span>
+            </div>
           </div>
 
           <!-- Studio & Location Notice -->
           <div class="flex flex-col justify-center">
             <span class="text-xs uppercase tracking-[0.25em] text-rose-500 font-semibold mb-2 block" data-i18n="studioSubtitle">Private Studio</span>
-            <h3 class="font-serif text-3xl font-bold text-warm-900 mb-4" data-i18n="studioHeading">몬트리올 사우스쇼어 프라이빗 살롱 안내</h3>
+            <h3 class="font-serif text-3xl font-bold text-warm-900 mb-4 hours-heading" data-i18n="studioHeading">몬트리올 사우스쇼어 프라이빗 살롱 안내</h3>
             <p class="text-base text-warm-800 leading-relaxed mb-6" data-i18n="studioIntro"><strong>yeppeujiyou</strong>는 캐나다 몬트리올 사우스쇼어(South Shore, QC)에 위치한 쾌적하고 조용한 프라이빗 홈 스튜디오입니다.</p>
 
             <div class="space-y-4 text-sm text-warm-800 mb-8">
-              <div class="flex items-start gap-3">
-                <span class="text-rose-500 text-base mt-0.5">📍</span>
-                <div>
+              <div class="icon-text-row icon-text-row--lg">
+                <span class="icon-text-prefix text-rose-500 text-base mt-0.5" aria-hidden="true">📍</span>
+                <div class="icon-text-body">
                   <strong class="text-warm-900" data-i18n="locAddressTitle">살롱 상세 주소</strong>
-                  <p class="text-xs text-warm-800 mt-0.5" data-i18n="locAddressDesc">고객님의 프라이버시와 1:1 케어 특성상, <strong>예약 확정 시 상세 주소와 주차 위치</strong>를 문자로 안내해 드립니다.</p>
+                  <p class="text-xs text-warm-800 mt-0.5 leading-relaxed" data-i18n="locAddressDesc">고객님의 프라이버시와 1:1 케어 특성상, <strong>예약 확정 시 상세 주소와 주차 위치</strong>를 문자로 안내해 드립니다.</p>
                 </div>
               </div>
-              <div class="flex items-start gap-3">
-                <span class="text-rose-500 text-base mt-0.5">🚗</span>
-                <div>
+              <div class="icon-text-row icon-text-row--lg">
+                <span class="icon-text-prefix text-rose-500 text-base mt-0.5" aria-hidden="true">🚗</span>
+                <div class="icon-text-body">
                   <strong class="text-warm-900" data-i18n="locParkingTitle">편리한 주차</strong>
-                  <p class="text-xs text-warm-800 mt-0.5" data-i18n="locParkingDesc">스튜디오 앞 주차 가능하여 자차로 편안하게 방문하실 수 있습니다.</p>
+                  <p class="text-xs text-warm-800 mt-0.5 leading-relaxed" data-i18n="locParkingDesc">스튜디오 앞 주차 가능하여 자차로 편안하게 방문하실 수 있습니다.</p>
                 </div>
               </div>
-              <div class="flex items-start gap-3">
-                <span class="text-rose-500 text-base mt-0.5">💳</span>
-                <div>
+              <div class="icon-text-row icon-text-row--lg">
+                <span class="icon-text-prefix text-rose-500 text-base mt-0.5" aria-hidden="true">💳</span>
+                <div class="icon-text-body">
                   <strong class="text-warm-900" data-i18n="locPaymentTitle">결제 안내</strong>
-                  <p class="text-xs text-warm-800 mt-0.5" data-i18n="locPaymentDesc">e-Transfer 및 Cash 결제가 가능합니다.</p>
+                  <p class="text-xs text-warm-800 mt-0.5 leading-relaxed" data-i18n="locPaymentDesc">e-Transfer 및 Cash 결제가 가능합니다.</p>
                 </div>
               </div>
             </div>
@@ -884,9 +899,9 @@
       </div>
 
       <!-- Notice: No Call Only Text -->
-      <div class="bg-rose-50 border border-rose-200 rounded-xl p-3 text-xs text-rose-800 flex items-center gap-2 mb-6">
-        <span class="text-base">📌</span>
-        <span data-i18n="modalPolicy"><strong>No call / Only text</strong>: 시술 중 통화가 불가하여 문자로 접수됩니다.</span>
+      <div class="bg-rose-50 border border-rose-200 rounded-xl p-3 text-xs text-rose-800 leading-relaxed icon-text-row mb-6">
+        <span class="icon-text-prefix text-base leading-snug" aria-hidden="true">📌</span>
+        <span class="icon-text-body" data-i18n="modalPolicy"><strong>No call / Only text</strong>: 시술 중 통화가 불가하여 문자로 접수됩니다.</span>
       </div>
 
       <!-- Form Inputs -->
